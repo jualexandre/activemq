@@ -1,0 +1,10 @@
+services:
+
+  activemq:
+    image: apache/activemq-classic:latest
+    container_name: activemq
+    ports:
+      - "61616:61616" # OpenWire (STOMP sur TCP)
+      - "61614:61614" # WebSocket (STOMP over WebSocket)
+      - "8161:8161"   # Admin Web Interface
+      - "5672:5672"   # AMQP
